@@ -45,7 +45,7 @@ export const About: React.FC = () => {
             <div className="relative max-w-md mx-auto">
               <div className="aspect-[4/5] rounded-[2rem] overflow-hidden bg-cream-dark border border-stone-200/70 shadow-md">
                 <img
-                  src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80"
+                  src="/dra-clara-mendes.png"
                   alt="Dra. Clara Mendes - Esteticista e Cosmetóloga"
                   className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"
                 />

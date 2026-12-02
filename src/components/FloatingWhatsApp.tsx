@@ -40,7 +40,7 @@ export const FloatingWhatsApp: React.FC = () => {
               <div className="flex items-center gap-3">
                 <div className="relative">
                   <img
-                    src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=160&q=80"
+                    src="/dra-clara-mendes.png"
                     alt="Dra. Clara Mendes"
                     className="w-10 h-10 rounded-full object-cover object-top border-2 border-white/80"
                   />
